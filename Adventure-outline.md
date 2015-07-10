@@ -64,6 +64,8 @@ Once again, if the heroes have had too easy a time finding the artifact capable 
 ### Cruel Trick: Mission is a Ruse
 
 In the course of their adventuring, the heroes discover they have been tricked into performing a mission which helps the Master Villain.
----------------
+
+---
+
 Created with donjon.
 
